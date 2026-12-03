@@ -1,0 +1,182 @@
+.all-sos-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.filters-card {
+  padding: 1.5rem !important;
+  min-height: auto !important;
+}
+
+.filters-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.sos-requests-dashboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sos-expanded-card {
+  padding: 2rem !important;
+  transition: var(--transition);
+}
+
+.sos-expanded-card:hover {
+  border-color: rgba(239, 68, 68, 0.35);
+  box-shadow: 0 15px 35px rgba(239, 68, 68, 0.05);
+}
+
+.sos-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.type-badge-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.type-badge-container h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0;
+  font-weight: 800;
+}
+
+.type-badge-container .bullet {
+  color: rgba(255, 255, 255, 0.12);
+}
+
+.type-badge-container .district-tag {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.status-dropdown-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.status-dropdown-container label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-select {
+  width: 140px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.sos-card-body {
+  align-items: start;
+}
+
+.desc-text {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 1.1rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-danger);
+}
+
+.sos-details-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.sos-details-grid strong {
+  color: var(--text-main);
+}
+
+.gps-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.gmaps-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.gmaps-link:hover {
+  text-decoration: underline;
+}
+
+/* Assignments form column styling */
+.assignment-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .assignment-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.assignment-form label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.assignment-empty-note {
+  color: var(--text-dim);
+  display: block;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  margin-top: 0.4rem;
+}
+
+.notes-action-wrapper label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+.notes-input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.notes-input-group input {
+  flex: 1;
+}
+
+.notes-input-group button {
+  padding: 0.8rem 1.25rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}

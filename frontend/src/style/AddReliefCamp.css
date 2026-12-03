@@ -1,0 +1,44 @@
+.add-camp-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0 3rem;
+  min-height: calc(100vh - 200px);
+}
+
+.form-container-camp {
+  max-width: 680px;
+  width: 100%;
+  padding: 2.5rem;
+}
+
+.facilities-checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 600px) {
+  .facilities-checkbox-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.checkbox-item-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.checkbox-item-label input {
+  cursor: pointer;
+  accent-color: var(--color-primary);
+}

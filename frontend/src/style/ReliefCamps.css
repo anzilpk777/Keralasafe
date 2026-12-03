@@ -1,0 +1,207 @@
+.camps-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.filter-card-camps {
+  padding: 1.25rem !important;
+  min-height: auto !important;
+}
+
+.empty-camps-card {
+  text-align: center;
+  padding: 4rem 2rem !important;
+}
+
+.empty-camps-card .camp-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.empty-camps-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.empty-camps-card p {
+  color: var(--text-muted);
+}
+
+/* Camps Grid */
+.camps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .camps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.camp-detail-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+}
+
+.camp-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.25rem;
+  gap: 1rem;
+}
+
+.camp-badge-district {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.camp-card-header h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0;
+  line-height: 1.3;
+}
+
+.vacancy-counter {
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+}
+
+.vacancy-counter .num {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-blue);
+  line-height: 1.1;
+}
+
+.vacancy-counter .lbl {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.address-text {
+  font-size: 0.9rem;
+  color: var(--text-main);
+  margin-bottom: 1.25rem;
+}
+
+.occupancy-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.occupancy-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.occupancy-labels strong {
+  color: var(--text-main);
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--color-success);
+  border-radius: 3px;
+}
+
+.progress-bar-fill.full {
+  background: var(--color-danger);
+}
+
+/* Facilities styles */
+.facilities-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.facilities-section strong {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.facilities-tags-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.facility-tag-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  color: var(--text-main);
+  transition: var(--transition);
+}
+
+.facility-tag-item:hover {
+  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #34d399;
+}
+
+.camp-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 1rem;
+  font-size: 0.85rem;
+}
+
+.camp-phone-number {
+  color: var(--text-muted);
+}
+
+.camp-phone-number strong {
+  color: var(--text-main);
+}
+
+.directions-link-camp {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.directions-link-camp:hover {
+  text-decoration: underline;
+}

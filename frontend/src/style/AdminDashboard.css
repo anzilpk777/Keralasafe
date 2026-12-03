@@ -1,0 +1,231 @@
+.admin-dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.metrics-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dashboard-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.dashboard-header-row h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.dashboard-header-row p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.admin-quick-actions {
+  display: flex;
+  gap: 0.85rem;
+}
+
+/* Metric Cards override alignments */
+.metric-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.6rem !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.metric-card .metric-icon {
+  font-size: 2.2rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-frosted);
+  width: 55px;
+  height: 55px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.metric-card.border-blue .metric-icon .icon {
+  color: var(--color-blue);
+}
+
+.metric-card:hover .metric-icon {
+  transform: scale(1.05) rotate(5deg);
+}
+
+.metric-data {
+  display: flex;
+  flex-direction: column;
+}
+
+.metric-title {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.metric-num {
+  font-size: 1.8rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.1;
+  margin: 0.15rem 0;
+}
+
+.metric-subtext {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+}
+
+/* Colored borders and icons glows */
+.metric-card.border-blue { border-left: 4px solid var(--color-blue); }
+.metric-card.border-blue:hover { border-color: var(--color-blue); box-shadow: 0 0 20px var(--color-blue-glow); }
+
+.metric-card.border-red { border-left: 4px solid var(--color-danger); }
+.metric-card.border-red .metric-icon .icon { color: var(--color-danger); }
+.metric-card.border-red:hover { border-color: var(--color-danger); box-shadow: 0 0 20px var(--color-danger-glow); }
+
+.metric-card.border-green { border-left: 4px solid var(--color-success); }
+.metric-card.border-green .metric-icon .icon { color: var(--color-success); }
+.metric-card.border-green:hover { border-color: var(--color-success); box-shadow: 0 0 20px var(--color-success-glow); }
+
+.metric-card.border-orange { border-left: 4px solid var(--color-high); }
+.metric-card.border-orange .metric-icon .icon { color: var(--color-high); }
+.metric-card.border-orange:hover { border-color: var(--color-high); box-shadow: 0 0 20px var(--color-high-glow); }
+
+.metric-card.border-purple { border-left: 4px solid var(--color-purple); }
+.metric-card.border-purple .metric-icon .icon { color: var(--color-purple); }
+.metric-card.border-purple:hover { border-color: var(--color-purple); box-shadow: 0 0 20px var(--color-purple-glow); }
+
+.metric-card.border-emerald { border-left: 4px solid #10b981; }
+.metric-card.border-emerald .metric-icon .icon { color: #10b981; }
+.metric-card.border-emerald:hover { border-color: #10b981; box-shadow: 0 0 20px rgba(16, 185, 129, 0.25); }
+
+.metric-card.border-blue { background: linear-gradient(145deg, rgba(30, 58, 138, 0.15), rgba(15, 23, 42, 0.45)); }
+.metric-card.border-red { background: linear-gradient(145deg, rgba(127, 29, 29, 0.15), rgba(15, 23, 42, 0.45)); }
+.metric-card.border-green { background: linear-gradient(145deg, rgba(6, 78, 59, 0.15), rgba(15, 23, 42, 0.45)); }
+.metric-card.border-orange { background: linear-gradient(145deg, rgba(120, 53, 4, 0.15), rgba(15, 23, 42, 0.45)); }
+.metric-card.border-purple { background: linear-gradient(145deg, rgba(88, 28, 135, 0.15), rgba(15, 23, 42, 0.45)); }
+.metric-card.border-emerald { background: linear-gradient(145deg, rgba(6, 78, 59, 0.15), rgba(15, 23, 42, 0.45)); }
+
+/* Threat Score Matrix layouts */
+.risk-matrix-section h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  margin-bottom: 0.35rem;
+}
+
+.section-desc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin-bottom: 1.75rem;
+}
+
+.score-cell-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  width: 130px;
+}
+
+.small-score-bar {
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.small-score-bar .bar-fill {
+  height: 100%;
+  border-radius: 2px;
+}
+
+.small-score-bar .bar-fill.bg-low { background-color: var(--color-success); box-shadow: 0 0 8px var(--color-success-glow); }
+.small-score-bar .bar-fill.bg-medium { background-color: var(--color-warning); box-shadow: 0 0 8px var(--color-warning-glow); }
+.small-score-bar .bar-fill.bg-high { background-color: var(--color-danger); box-shadow: 0 0 10px var(--color-danger-glow); }
+
+/* Risk threat tags */
+.badge-risk-low {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.badge-risk-medium {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.badge-risk-high {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.45);
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.25);
+  animation: neon-pulse-red 2s infinite alternate;
+}
+
+/* Recent SOS Table tags */
+.recent-sos-section h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  margin-bottom: 0;
+}
+
+.responder-summary-cell {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.team-tag {
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.volunteer-tag {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.unassigned-cell {
+  color: var(--text-dim);
+  font-style: italic;
+  font-size: 0.825rem;
+}
+
+@media (max-width: 1040px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

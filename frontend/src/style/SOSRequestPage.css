@@ -1,0 +1,69 @@
+.sos-request-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sos-title-section {
+  text-align: left;
+}
+
+.sos-title-section h2 {
+  font-size: 2.2rem;
+  font-weight: 850;
+  margin-bottom: 0.5rem;
+}
+
+.sos-title-section p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.sos-form-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1.3fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .sos-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sos-form-card {
+  padding: 2.2rem !important;
+}
+
+.map-selection-card {
+  display: flex;
+  flex-direction: column;
+  height: 650px;
+  background: linear-gradient(145deg, rgba(15, 45, 37, .8), rgba(6, 24, 19, .8));
+}
+
+.map-card-header {
+  margin-bottom: 1rem;
+}
+
+.map-card-header h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+.map-card-header p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.selector-map-container {
+  flex: 1;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.btn-sos-submit {
+  padding: 0.9rem !important;
+  font-size: 1.05rem !important;
+}

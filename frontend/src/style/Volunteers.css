@@ -1,0 +1,159 @@
+.volunteer-setting-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 0 3rem;
+  min-height: calc(100vh - 200px);
+}
+
+.volunteer-form-container {
+  max-width: 650px;
+  width: 100%;
+  padding: 2.5rem;
+}
+
+.volunteer-assignments-container {
+  max-width: 650px;
+  width: 100%;
+  padding: 2.5rem;
+}
+
+.assignment-item {
+  padding: 1.5rem;
+  border-radius: var(--radius-sm);
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.assignment-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.margin-t-2 {
+  margin-top: 2rem;
+}
+
+.skills-checkbox-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  margin-top: 0.25rem;
+}
+
+.checkbox-skill-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.checkbox-skill-item input {
+  cursor: pointer;
+  accent-color: var(--color-success);
+}
+
+.btn-update-vol {
+  width: 100%;
+  padding: 0.85rem !important;
+  font-size: 1rem !important;
+  margin-top: 1rem;
+}
+
+/* Admin list layout */
+.volunteers-list-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.filter-card-volunteers {
+  padding: 1.5rem !important;
+  min-height: auto !important;
+}
+
+.filter-card-volunteers h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.empty-volunteers-card {
+  text-align: center;
+  padding: 4rem 2rem !important;
+}
+
+.skills-tags-td {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.skill-bubble {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  color: var(--text-main);
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.skill-bubble:hover {
+  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: #34d399;
+}
+
+.no-skills-tag {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-style: italic;
+}
+
+.urgent-assignment-banner {
+  max-width: 650px;
+  width: 100%;
+  padding: 1.5rem 2rem;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid #ef4444;
+  border-radius: var(--radius-sm);
+  color: #fca5a5;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+}
+
+.urgent-assignment-banner h3 {
+  color: #ef4444;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.animate-pulse-danger {
+  animation: pulse-danger-anim 2s infinite;
+}
+
+@keyframes pulse-danger-anim {
+  0% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(239, 68, 68, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}

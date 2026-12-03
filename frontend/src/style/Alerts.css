@@ -1,0 +1,125 @@
+.alerts-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.filter-card-alerts {
+  padding: 1.25rem !important;
+  min-height: auto !important;
+}
+
+.district-filter-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.district-filter-group label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.district-select-filter {
+  max-width: 250px;
+}
+
+.empty-alerts-card {
+  text-align: center;
+  padding: 4rem 2rem !important;
+}
+
+.empty-alerts-card .smile-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.empty-alerts-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.empty-alerts-card p {
+  color: var(--text-muted);
+}
+
+/* Alerts Masonry Layout Grid */
+.alerts-masonry {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .alerts-masonry {
+    grid-template-columns: 1fr;
+  }
+}
+
+.alert-item-box {
+  border-left: 5px solid var(--color-primary);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 200px;
+}
+
+.alert-item-box.severity-critical { border-left-color: var(--color-danger); }
+.alert-item-box.severity-high { border-left-color: var(--color-high); }
+.alert-item-box.severity-medium { border-left-color: var(--color-warning); }
+.alert-item-box.severity-low { border-left-color: var(--color-primary); }
+
+.expired-opacity {
+  opacity: 0.55;
+  border-left-color: #64748b !important;
+}
+
+.expired-opacity:hover {
+  opacity: 0.85;
+}
+
+.alert-box-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.alert-district-pin {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-main);
+}
+
+.alert-box-body h4 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+}
+
+.expired-text-tag {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.message-content {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+}
+
+.alert-box-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.35);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 0.75rem;
+}

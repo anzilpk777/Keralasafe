@@ -1,0 +1,33 @@
+.notfound-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5rem 0;
+  min-height: calc(100vh - 250px);
+}
+
+.notfound-card {
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 3rem !important;
+}
+
+.notfound-icon {
+  font-size: 4rem;
+}
+
+.notfound-card h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0;
+}
+
+.notfound-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}

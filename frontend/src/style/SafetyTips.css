@@ -1,0 +1,113 @@
+.safety-tips-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.safety-tips-page .page-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.safety-tips-page .page-header p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 900px) {
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tip-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.tip-card.border-blue { border-top: 4px solid var(--color-blue); }
+.tip-card.border-red { border-top: 4px solid var(--color-danger); }
+.tip-card.border-orange { border-top: 4px solid var(--color-high); }
+.tip-card.border-purple { border-top: 4px solid var(--color-purple); }
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.card-heading .icon {
+  font-size: 1.8rem;
+}
+
+.card-heading h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0;
+}
+
+.tip-content ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.tip-content ul li strong {
+  color: var(--text-main);
+}
+
+/* Emergency bag checklist elements */
+.emergency-kit-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.emergency-kit-section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0;
+}
+
+.emergency-kit-section .sub {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.kit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .kit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.kit-item {
+  background: rgba(15, 23, 42, 0.35);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 1.1rem;
+  font-size: 0.85rem;
+  color: var(--text-main);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.kit-item:hover {
+  background: rgba(20, 31, 54, 0.5);
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
